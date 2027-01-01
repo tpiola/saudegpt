@@ -47,3 +47,7 @@ test-results/
 
 # lhci
 .lighthouseci/
+
+# env file puro (não era coberto pelos padrões .env*.local/.env*.production)
+.env
+!.env.example
